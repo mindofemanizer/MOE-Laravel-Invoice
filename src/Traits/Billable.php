@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Traits;
+namespace Moe\Invoice\Traits;
 
 use Illuminate\Database\Eloquent\Relations\MorphMany;
-use MOE\Invoice\Models\Invoice;
+use Moe\Invoice\Models\Invoice;
 
 trait Billable
 {
@@ -16,7 +16,7 @@ trait Billable
 
     public function createInvoice(array $data, array $items = [], ?string $prefix = null): Invoice
     {
-        return app(\MOE\Invoice\Services\InvoiceService::class)
+        return app(\Moe\Invoice\Services\InvoiceService::class)
             ->create(array_merge($data, [
                 'billable_type' => $this->getMorphClass(),
                 'billable_id' => $this->getKey(),

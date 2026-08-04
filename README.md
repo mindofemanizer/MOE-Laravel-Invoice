@@ -11,7 +11,7 @@ Package invoice lifecycle untuk Laravel — multi-tenant, auto-numbering, rekons
 
 ```bash
 composer require moe/laravel-invoice
-php artisan vendor:publish --provider="MOE\\Invoice\\InvoiceServiceProvider" --tag="moe-invoice-config"
+php artisan vendor:publish --provider="Moe\\Invoice\\InvoiceServiceProvider" --tag="moe-invoice-config"
 php artisan migrate
 ```
 
@@ -20,7 +20,7 @@ php artisan migrate
 ### 1. Buat invoice
 
 ```php
-use MOE\Invoice\Facades\Invoice;
+use Moe\Invoice\Facades\Invoice;
 
 $invoice = Invoice::create(
     ['tenant_id' => 1, 'tax_rate' => 11],
@@ -77,7 +77,7 @@ draft → sent → overdue
 ## Billable (Trait)
 
 ```php
-use MOE\Invoice\Traits\Billable;
+use Moe\Invoice\Traits\Billable;
 
 class Order extends Model
 {
@@ -105,7 +105,7 @@ Pasang listener untuk auto-reconcile saat payment sukses:
 
 ```php
 // EventServiceProvider.php
-use MOE\Invoice\Listeners\PaymentPaidListener;
+use Moe\Invoice\Listeners\PaymentPaidListener;
 
 protected $listen = [
     'payment.paid' => [PaymentPaidListener::class],

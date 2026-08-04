@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice;
+namespace Moe\Invoice;
 
 use Illuminate\Support\ServiceProvider;
-use MOE\Invoice\Contracts\InvoiceNumberGeneratorInterface;
-use MOE\Invoice\Services\InvoiceNumberGenerator;
-use MOE\Invoice\Services\InvoiceService;
+use Moe\Invoice\Contracts\InvoiceNumberGeneratorInterface;
+use Moe\Invoice\Services\InvoiceNumberGenerator;
+use Moe\Invoice\Services\InvoiceService;
 
 class InvoiceServiceProvider extends ServiceProvider
 {

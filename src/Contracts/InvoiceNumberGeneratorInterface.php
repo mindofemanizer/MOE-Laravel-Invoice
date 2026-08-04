@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Contracts;
+namespace Moe\Invoice\Contracts;
 
 interface InvoiceNumberGeneratorInterface
 {

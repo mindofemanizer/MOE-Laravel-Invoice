@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Facades;
+namespace Moe\Invoice\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use MOE\Invoice\Services\InvoiceService;
+use Moe\Invoice\Services\InvoiceService;
 
 /**
- * @method static \MOE\Invoice\Models\Invoice create(array $data, array $items = [], ?string $prefix = null)
- * @method static \MOE\Invoice\Models\Invoice send(\MOE\Invoice\Models\Invoice $invoice)
- * @method static \MOE\Invoice\Models\Invoice markPaid(\MOE\Invoice\Models\Invoice $invoice, float $amount, ?string $paymentId = null)
- * @method static \MOE\Invoice\Models\Invoice cancel(\MOE\Invoice\Models\Invoice $invoice, ?string $reason = null)
- * @method static \MOE\Invoice\Models\Invoice markOverdue(\MOE\Invoice\Models\Invoice $invoice)
- * @method static \MOE\Invoice\Models\Invoice recalculate(\MOE\Invoice\Models\Invoice $invoice)
- * @method static \MOE\Invoice\Models\Invoice addItem(\MOE\Invoice\Models\Invoice $invoice, array $itemData)
+ * @method static \Moe\Invoice\Models\Invoice create(array $data, array $items = [], ?string $prefix = null)
+ * @method static \Moe\Invoice\Models\Invoice send(\Moe\Invoice\Models\Invoice $invoice)
+ * @method static \Moe\Invoice\Models\Invoice markPaid(\Moe\Invoice\Models\Invoice $invoice, float $amount, ?string $paymentId = null)
+ * @method static \Moe\Invoice\Models\Invoice cancel(\Moe\Invoice\Models\Invoice $invoice, ?string $reason = null)
+ * @method static \Moe\Invoice\Models\Invoice markOverdue(\Moe\Invoice\Models\Invoice $invoice)
+ * @method static \Moe\Invoice\Models\Invoice recalculate(\Moe\Invoice\Models\Invoice $invoice)
+ * @method static \Moe\Invoice\Models\Invoice addItem(\Moe\Invoice\Models\Invoice $invoice, array $itemData)
  */
 class Invoice extends Facade
 {

@@ -22,18 +22,18 @@
     },
     "autoload": {
         "psr-4": {
-            "MOE\\Invoice\\": "src/"
+            "Moe\\Invoice\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "MOE\\Invoice\\Tests\\": "tests/"
+            "Moe\\Invoice\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "MOE\\Invoice\\InvoiceServiceProvider"
+                "Moe\\Invoice\\InvoiceServiceProvider"
             ]
         }
     },

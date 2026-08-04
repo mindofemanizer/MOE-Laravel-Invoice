@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Services;
+namespace Moe\Invoice\Services;
 
 use Illuminate\Support\Facades\DB;
-use MOE\Invoice\Contracts\InvoiceNumberGeneratorInterface;
-use MOE\Invoice\Models\Invoice;
+use Moe\Invoice\Contracts\InvoiceNumberGeneratorInterface;
+use Moe\Invoice\Models\Invoice;
 
 class InvoiceService
 {

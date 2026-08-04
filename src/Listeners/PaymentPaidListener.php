@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Listeners;
+namespace Moe\Invoice\Listeners;
 
 use Illuminate\Support\Facades\Log;
-use MOE\Invoice\Models\Invoice;
-use MOE\Invoice\Services\InvoiceService;
+use Moe\Invoice\Models\Invoice;
+use Moe\Invoice\Services\InvoiceService;
 
 class PaymentPaidListener
 {

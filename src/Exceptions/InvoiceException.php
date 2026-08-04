@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace MOE\Invoice\Exceptions;
+namespace Moe\Invoice\Exceptions;
 
 use RuntimeException;
 

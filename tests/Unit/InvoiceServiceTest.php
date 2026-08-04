@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-use MOE\Invoice\Facades\Invoice;
-use MOE\Invoice\Models\Invoice as InvoiceModel;
-use MOE\Invoice\Services\InvoiceService;
-use MOE\Invoice\Tests\TestCase;
+use Moe\Invoice\Facades\Invoice;
+use Moe\Invoice\Models\Invoice as InvoiceModel;
+use Moe\Invoice\Services\InvoiceService;
+use Moe\Invoice\Tests\TestCase;
 
 uses(TestCase::class);
 
