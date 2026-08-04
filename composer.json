@@ -1,64 +1,65 @@
-{
-    "name": "moe/laravel-invoice",
-    "description": "MOE invoice lifecycle package for Laravel — multi-tenant, payment reconciliation, PDF.",
-    "type": "library",
-    "license": "MIT",
-    "keywords": [
-        "laravel",
-        "invoice",
-        "pdf",
-        "billing",
-        "payment",
-        "multi-tenant",
-        "moe"
-    ],
-    "authors": [
-        {
-            "name": "MindOfEmanizer",
-            "email": "mindofemanizer@users.noreply.github.com"
-        }
-    ],
-    "support": {
-        "issues": "https://github.com/mindofemanizer/MOE-Laravel-Invoice/issues",
-        "source": "https://github.com/mindofemanizer/MOE-Laravel-Invoice"
-    },
-    "require": {
-        "php": "^8.2",
-        "illuminate/support": "^11 | ^12 | ^13",
-        "illuminate/database": "^11 | ^12 | ^13",
-        "dompdf/dompdf": "^3.0"
-    },
-    "require-dev": {
-        "pestphp/pest": "^3.0",
-        "orchestra/testbench": "^8 | ^9 | ^10",
-        "mockery/mockery": "^1.6"
-    },
-    "autoload": {
-        "psr-4": {
-            "Moe\\Invoice\\": "src/"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "Moe\\Invoice\\Tests\\": "tests/"
-        }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Moe\\Invoice\\InvoiceServiceProvider"
-            ]
-        }
-    },
-    "scripts": {
-        "test": "vendor/bin/pest"
-    },
-    "minimum-stability": "stable",
-    "prefer-stable": true,
-    "config": {
-        "sort-packages": true,
-        "allow-plugins": {
-            "pestphp/pest-plugin": true
-        }
-    }
+﻿{
+    "name":  "moe/laravel-invoice",
+    "description":  "MOE invoice lifecycle package for Laravel â€” multi-tenant, payment reconciliation, PDF.",
+    "type":  "library",
+    "license":  "MIT",
+    "keywords":  [
+                     "laravel",
+                     "invoice",
+                     "pdf",
+                     "billing",
+                     "payment",
+                     "multi-tenant",
+                     "moe"
+                 ],
+    "authors":  [
+                    {
+                        "name":  "MindOfEmanizer",
+                        "email":  "mindofemanizer@users.noreply.github.com"
+                    }
+                ],
+    "support":  {
+                    "issues":  "https://github.com/mindofemanizer/MOE-Laravel-Invoice/issues",
+                    "source":  "https://github.com/mindofemanizer/MOE-Laravel-Invoice"
+                },
+    "require":  {
+                    "php":  "^8.2",
+                    "illuminate/support":  "^11 | ^12 | ^13",
+                    "illuminate/database":  "^11 | ^12 | ^13",
+                    "dompdf/dompdf":  "^3.0"
+                },
+    "require-dev":  {
+                        "pestphp/pest":  "^3.0",
+                        "orchestra/testbench":  "^8 | ^9 | ^10",
+                        "mockery/mockery":  "^1.6"
+                    },
+    "autoload":  {
+                     "psr-4":  {
+                                   "Moe\\Invoice\\":  "src/"
+                               }
+                 },
+    "autoload-dev":  {
+                         "psr-4":  {
+                                       "Moe\\Invoice\\Tests\\":  "tests/"
+                                   }
+                     },
+    "extra":  {
+                  "laravel":  {
+                                  "providers":  [
+                                                    "Moe\\Invoice\\InvoiceServiceProvider"
+                                                ]
+                              }
+              },
+    "scripts":  {
+                    "test":  "pest",
+                    "test-coverage":  "pest --coverage"
+                },
+    "minimum-stability":  "stable",
+    "prefer-stable":  true,
+    "config":  {
+                   "sort-packages":  true,
+                   "allow-plugins":  {
+                                         "pestphp/pest-plugin":  true
+                                     }
+               }
 }
