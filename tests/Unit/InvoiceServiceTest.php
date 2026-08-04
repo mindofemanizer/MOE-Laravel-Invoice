@@ -5,9 +5,6 @@ declare(strict_types=1);
 use Moe\Invoice\Facades\Invoice;
 use Moe\Invoice\Models\Invoice as InvoiceModel;
 use Moe\Invoice\Services\InvoiceService;
-use Moe\Invoice\Tests\TestCase;
-
-uses(TestCase::class);
 
 beforeEach(function () {
     $this->service = app(InvoiceService::class);
