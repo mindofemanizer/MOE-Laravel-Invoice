@@ -21,12 +21,12 @@ class InvoiceServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
+
         if ($this->app->runningInConsole()) {
             $this->publishes([
                 __DIR__ . '/../config/moe-invoice.php' => config_path('moe-invoice.php'),
             ], 'moe-invoice-config');
-
-            $this->loadMigrationsFrom(__DIR__ . '/../database/migrations');
         }
     }
 }
