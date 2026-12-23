@@ -1,6 +1,6 @@
-﻿# MOE Laravel Invoice
+# MOE Laravel Invoice
 
-Package invoice lifecycle untuk Laravel â€” multi-tenant, auto-numbering, rekonsiliasi pembayaran, PDF.
+Package invoice lifecycle untuk Laravel — multi-tenant, auto-numbering, rekonsiliasi pembayaran, PDF.
 
 ## Persyaratan
 
@@ -67,10 +67,10 @@ $updated = Invoice::addItem($invoice, [
 ## Status Invoice
 
 ```
-draft â†’ sent â†’ overdue
-         â†“        â†“
-      partial â†’ paid
-         â†“
+draft → sent → overdue
+         ↓        ↓
+      partial → paid
+         ↓
    cancelled / refunded
 ```
 
@@ -135,4 +135,4 @@ composer test
 
 ## Lisensi
 
-MIT Â© MOE (MindOfEmanizer)
+MIT © MOE (MindOfEmanizer)
