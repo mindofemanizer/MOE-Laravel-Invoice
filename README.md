@@ -4,13 +4,13 @@ Package invoice lifecycle untuk Laravel — multi-tenant, auto-numbering, rekons
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-invoice:dev-main
+composer require moe/laravel-invoice:^1.0
 php artisan vendor:publish --provider="Moe\\Invoice\\InvoiceServiceProvider" --tag="moe-invoice-config"
 php artisan migrate
 ```
